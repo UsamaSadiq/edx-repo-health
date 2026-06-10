@@ -27,10 +27,6 @@ tables:
   sql: SELECT repo_name, ownership_squad FROM dashboard_main WHERE requires_nose = 1
   description: This test runner was abandoned several years ago, it should be replaced with pytest.
 
-- title: Missing Python 3.8 Classifier
-  sql: SELECT repo_name, ownership_squad FROM dashboard_main WHERE setup_py_pypi_name IS NOT NULL AND setup_py_pypi_name != '' AND setup_py_py38_classifiers = 0
-  description: All our packages should work with Python 3.8, and setup.py should declare this explicitly when true to inform users and aid in future upgrades.
-
 # Use shorter and/or more readable column titles for these check names
 aliases:
   dependabot_alerts_critical_severity: Critical
