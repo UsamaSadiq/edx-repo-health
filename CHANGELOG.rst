@@ -14,6 +14,14 @@ Change Log
 Unreleased
 **********
 
+Removed
+=======
+* Removed Python 3.8 classifier check (``check_has_python_38_classifiers``)
+  from ``check_setup_py.py``. Python 3.8 reached EOL October 2024 and the
+  classifier is absent from all 182 tracked repos. A parameterized replacement
+  for current Python versions will be added separately.
+  Removed CSV column: ``setup_py.py38_classifiers``
+
 
 [2.0.0] - 2025-05-07
 ********************
